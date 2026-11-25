@@ -66,7 +66,7 @@
 
 Actively AI delivers "Intelligence-Led Revenue" — an AI revenue-intelligence platform whose Per-Account Agents work every prospect and customer account 24/7, surfacing next-best-actions and helping go-to-market teams execute them across the full lifecycle. The product spans an Agent Inbox, an Assistant, Watchtower, an API for embedding GTM intelligence into internal tools and workflows, and a hosted MCP server that connects its per-account agents into ChatGPT, Claude, and Cowork. Actively is backed by Bain Capital Ventures.
 
-**Areas:** Company · Ai Apps · AI Agents · Revenue Intelligence · Sales · Go-To-Market · MCP · Authentication · Sales Intelligence · Enterprise Software
+**Areas:** Company · Ai Apps · AI Agents · Revenue Intelligence · Sales · Go-To-Market · MCP · OAuth · Sales Intelligence · Enterprise Software · Authentication
 
 ## Actively on APIs.io
 
@@ -126,18 +126,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.1** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 14.3 |
-| Access clarity | 50.0 |
+| Access clarity | 57.4 |
 
-**Agent readiness 8.5** — agent-aware
+**Agent readiness 9.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,6 +160,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
 **Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
 
